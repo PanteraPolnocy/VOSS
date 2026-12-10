@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.9.5 - 10 December 2026
+
+- The private file gains a field log: notes from the household's first mission, in-world and for Theatre only, under "In the field". Its list of leak words grows by the new names and places in it.
+- No public file changed apart from the version, written in `SKILL.md`, `images/manifest.json`, `scripts/vosslib/__init__.py` and `scripts/data/commands.json`.
+
 ## 0.9.4 - 15 November 2026
 
 After a first run in the Claude app, where two things did not happen:
